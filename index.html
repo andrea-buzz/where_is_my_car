@@ -262,7 +262,13 @@
         </div>
 
         <footer>
-            <span onclick="openQRCodeModal()">Condividi</span>
+            <div class="modal-buttons">
+            <span> </span>
+            <span> </span>
+            <button class="btn-cancel" onclick="openQRCodeModal()">Condividi</button>
+            <span> </span>
+            <span> </span>
+            </div>
         </footer>
 
     </div>
@@ -282,7 +288,7 @@
         <div class="modal-content">
             <h2>Condividi</h2>
             <p>inquadra il QR Code per installare l'applicazione sul tuo dispositivo</p>
-            <img src="./img/qrcode.svg" width="300" height="300" loading="lazy" alt="qrcode"/>
+            <img src="./img/qrcode.svg" width="260" height="260" loading="lazy" alt="qrcode"/>
             <div class="modal-buttons">
                 <button class="btn-cancel" onclick="closeQRCodeModal()">Chiudi</button>
             </div>
