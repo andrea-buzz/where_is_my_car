@@ -13,3 +13,19 @@ self.addEventListener('fetch', (e) => {
         })
     );
 });
+
+// Nel service worker (sw.js)
+self.addEventListener('launch', (event) => {
+  event.waitUntil(
+    clients.matchAll({ type: 'window' }).then((clientList) => {
+      // Se c'è già una finestra aperta, portala in primo piano
+      for (const client of clientList) {
+        if (client.url.includes('/index.html') && 'focus' in client) {
+          return client.focus();
+        }
+      }
+      // Altrimenti apri una nuova finestra
+      return clients.openWindow('/index.html');
+    })
+  );
+});
