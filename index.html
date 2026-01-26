@@ -222,6 +222,14 @@
             text-align: center;
             justify-content: center;
         }
+
+        #qrcodeModal .img-qrcode {
+            margin-bottom: 15px;
+        }
+
+        #qrcodeModal p {
+            margin-bottom: 15px;
+        }
         
         footer .modal-buttons  button {
             white-space: nowrap;
@@ -298,7 +306,7 @@
         <div class="modal-content text-center">
             <h2>Condividi</h2>
             <p>inquadra il QR Code per installare l'applicazione sul tuo dispositivo</p>
-            <img src="./img/qrcode.svg" width="260" height="260" loading="lazy" alt="qrcode"/>
+            <img class="img-qrcode" src="./img/qrcode.svg" width="260" height="260" loading="lazy" alt="qrcode"/>
             <div class="modal-buttons">
                 <button class="btn-cancel" onclick="closeQRCodeModal()">Chiudi</button>
             </div>
