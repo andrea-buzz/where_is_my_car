@@ -279,12 +279,12 @@
             <p>inquadra il QR Code per installare l'applicazione sul tuo dispositivo</p>
             <img src="./img/qrcode.svg" width="300" height="300" loading="lazy" alt="qrcode"/>
             <div class="modal-buttons">
-                <button class="btn-cancel" onclick="closeModal()">Chiudi</button>
+                <button class="btn-cancel" onclick="closeQRCodeModal()">Chiudi</button>
             </div>
         </div>
     </div>
     <footer>
-        
+        <span onclick="openQRCodeModal()">Condividi</span>
     </footer>
     <script>
         let db;
@@ -353,6 +353,14 @@
             document.getElementById('confirmModal').classList.remove('show');
         }
 
+        function openQRCodeModal() {
+            document.getElementById('qrcodeModal').classList.add('show');
+        }
+
+        function closeQRCodeModal() {
+            document.getElementById('qrcodeModal').classList.remove('show');
+        }
+        
         async function savePosition() {
             closeModal();
             showStatus('Ottenendo la posizione...', 'info');
